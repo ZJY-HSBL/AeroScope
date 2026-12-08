@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/branding/logo.png" alt="AeroScope logo" width="230">
+</p>
+
 # AeroScope
 
 **UAV atmospheric and spectrum monitoring dashboard · 无人机大气环境与电磁频谱监测平台**

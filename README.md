@@ -2,9 +2,9 @@
 
 **UAV atmospheric and spectrum monitoring dashboard · 无人机大气环境与电磁频谱监测平台**
 
-AeroScope is a Vue 3 monitoring frontend for UAV operations, atmospheric sensing, electromagnetic-spectrum visualization, and device maintenance. It combines operational dashboards, map-based trajectory views, air-quality analysis, spectrum waterfall charts, and local development APIs in one interface.
+Vue 3 frontend for UAV monitoring, with flight tracks, air-quality charts, spectrum waterfalls and device maintenance pages.
 
-AeroScope 是一套面向无人机巡检场景的可视化监测前端，聚合无人机运行态势、大气环境监测、电磁频谱分析、轨迹地图与设备运维等功能。
+无人机巡检监测前端，包含飞行轨迹地图、空气质量图表、频谱瀑布图和设备运维页面。
 
 ## Features
 
